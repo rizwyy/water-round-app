@@ -25,6 +25,9 @@ export interface Customer {
   last_delivered: string;
   balance_due: number;
   location?: string | null;
+  address?: string | null;
+  latitude?: number | null;
+  longitude?: number | null;
   created_at?: string;
 }
 
@@ -33,4 +36,8 @@ export interface CustomerDraft {
   phone: string;
   cycle_days: number;
   price: number;
+  location?: string | null;
+  address?: string | null;
+  latitude?: number | null;
+  longitude?: number | null;
 }

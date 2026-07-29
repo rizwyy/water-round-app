@@ -81,6 +81,7 @@
           :business-type="businessType"
           :owner-name="profileStore.profile.business_name"
           @delivered="customersStore.markDelivered"
+          @undo-delivery="customersStore.undoDelivery"
           @paid="customersStore.markPaid"
           @remove="customersStore.removeCustomer"
         />
