@@ -14,19 +14,24 @@
         class="mx-auto flex max-w-3xl flex-col gap-4 sm:flex-row sm:items-start sm:justify-between"
       >
         <div class="min-w-0">
-          <h1 class="font-display text-xl font-bold sm:text-2xl">
-            {{ profileStore.profile.business_name }}'s
-            {{ businessType.label.toLowerCase() }} round
+          <h1
+            class="font-display text-[2.4rem] leading-10 font-bold sm:text-2xl"
+          >
+            {{ profileStore.profile.business_name }}<br />
           </h1>
-          <p class="mt-1 text-sm text-emerald-100/70">
-            Who needs a {{ businessType.unit }}, and who owes what.
-          </p>
         </div>
-        <div class="flex flex-wrap gap-2 sm:flex-shrink-0">
-          <button class="settings-btn" @click="changeBusiness">
-            Change business
-          </button>
+        <div
+          class="flex justify-between items-center gap-2 sm:flex-shrink-0 pt-[2rem]"
+        >
+          <!-- <button class="settings-btn" @click="changeBusiness">Change business</button> -->
           <button class="settings-btn" @click="signOut">Sign out</button>
+
+          <button
+            class="inline-flex items-center rounded-lg bg-emerald-100/20 px-3 py-2 text-sm font-semibold text-white hover:bg-white/10 sm:hidden"
+            @click="showAddForm = !showAddForm"
+          >
+            + Add customer
+          </button>
         </div>
       </div>
     </header>
@@ -51,7 +56,7 @@
           >
         </div>
         <button
-          class="ml-auto self-end rounded-lg bg-brand-light px-8 py-2.5 text-sm font-semibold text-white hover:bg-brand sm:ml-0 sm:w-auto"
+          class="ml-auto hidden self-end rounded-lg bg-brand-light px-8 py-2.5 text-sm font-semibold text-white hover:bg-brand sm:ml-0 sm:flex sm:w-auto"
           @click="showAddForm = !showAddForm"
         >
           + Add customer
